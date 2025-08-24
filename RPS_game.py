@@ -1,21 +1,21 @@
 import random
 def welcome():
     print("*"*43)
-    print("* Welcome to the rock papper scissor gmae *")
+    print("* Welcome to the rock Paper scissor gmae *")
     print("*"*43)
 
 def rules():
     print("RULES OF THE GAME")
-    print("1. You are given 3 choice rock,papper and scissor")
+    print("1. You are given 3 choice rock,Paper and scissor")
     print("2. you will be participant with a computer")
-    print("3. in this game rock beats scissor,scissor beats papper and papper beat rock")
+    print("3. in this game rock beats scissor,scissor beats Paper and Paper beat rock")
 
-collection = {1:"Rock",2:"Papper",3:"Scissor"}
+collection = {1:"Rock",2:"Paper",3:"Scissor"}
 
 def game_start():
     print("Available choice")
     print("1. Rock")
-    print("2. Papper")
+    print("2. Paper")
     print("3. Scissor")
     try:
         choice = int(input("choose one from 1 to 3\n"))
